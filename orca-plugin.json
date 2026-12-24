@@ -1,0 +1,32 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-plugin.v2.schema.json",
+  "manifestVersion": 2,
+  "execution": "declarative",
+  "id": "logideal",
+  "name": "LogiDeal",
+  "version": "0.1.0",
+  "description": "Offers a local LogiDeal MCP server with 25 tools for signed deal records and offline-verifiable receipts to Orca agents.",
+  "author": {
+    "name": "aftres",
+    "url": "https://github.com/aftres"
+  },
+  "repository": "https://github.com/aftres/logideal-orca",
+  "license": "AGPL-3.0-only",
+  "homepage": "https://github.com/aftres/logideal",
+  "engines": {
+    "orca": ">=1.4.276"
+  },
+  "contributes": {
+    "mcpServers": [
+      {
+        "name": "logideal",
+        "command": "npx",
+        "args": [
+          "-y",
+          "--package=github:aftres/logideal-orca#v0.1.0",
+          "logideal-orca-mcp"
+        ]
+      }
+    ]
+  }
+}

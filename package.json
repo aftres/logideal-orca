@@ -1,0 +1,26 @@
+{
+  "name": "logideal-orca",
+  "version": "0.1.0",
+  "description": "Orca plugin that offers a local LogiDeal MCP server to Orca agents.",
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "bin": {
+    "logideal-orca-mcp": "bin/logideal-orca-mcp.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin/",
+    "logideal/src/",
+    "logideal/schema/",
+    "logideal/package.json",
+    "orca-plugin.json",
+    "README.md",
+    "LICENSE",
+    "test/"
+  ],
+  "scripts": {
+    "test": "node test/smoke.mjs"
+  }
+}
